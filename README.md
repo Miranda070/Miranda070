@@ -1,19 +1,51 @@
-# Welcome to my GitHub
+# Hi, I'm Isabela 
 
-Feel free to explore my repositories, check out my projects, and follow my journey as a software developer. I hope you find something interesting here!
+**Full-stack developer** focused on building clean, functional web applications with JavaScript, TypeScript, Node.js and React.
 
-## Technologies
+I enjoy turning ideas into working products, learning something new with every project, and writing code that is easy to read and maintain. Feel free to explore my repositories and follow my journey!
+
+---
+
+##  Tech Stack
+
+**Languages**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Front-end**
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## Contact
+**Back-end & Database**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+##  Projects
+
+### [Legado na pele](https://legado-na-pele.pages.dev/)
+Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsApp replies. React + TypeScript on Cloudflare..
+
+- **Stack:** React, Vite, React Router, JavaScript, TypeScript, CSS, Cloudflare Pages, Cloudflare Pages Functions, Cloudflare D1, Cloudflare R2, JWT, API REST, Git, GitHub
+- **Highlights:** Built a full-stack site and admin panel for a real tattoo studio, now live in production. The artist publishes photos, manages quote requests and replies to each client on WhatsApp. Runs entirely on Cloudflare's free tier.
+- 🔗 [Repository](https://github.com/Miranda070/legado-na-pele) · 
+
+
+##  Currently
+
+- Building and improving my projects
+- Deepening my knowledge of TypeScript and React
+- Open to learning, collaborating and new opportunities
+
+---
+
+## 📬 Let's Connect
 
 <p>
   <a href="mailto:mirandaisabela821@gmail.com">
@@ -22,14 +54,4 @@ Feel free to explore my repositories, check out my projects, and follow my journ
   <a href="https://www.linkedin.com/in/isabela-miranda-3b2538324" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-</p>
-
-Thank you for stopping by. Don't forget to drink some water. :)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg">
-  </picture>
 </p>
