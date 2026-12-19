@@ -1,6 +1,6 @@
 # Hi, I'm Isabela 
 
-**Full-stack developer** focused on building clean, functional web applications with JavaScript, TypeScript, Node.js and React.
+**Full-stack developer** focused on building clean, functional web applications.
 
 I enjoy turning ideas into working products, learning something new with every project, and writing code that is easy to read and maintain. Feel free to explore my repositories and follow my journey!
 
