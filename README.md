@@ -8,36 +8,32 @@ I enjoy turning ideas into working products, learning something new with every p
 
 ##  Tech Stack
 
-**Languages**
-
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-**Front-end**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Back-end & Database**
-
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ---
 
 ##  Projects
 
-### [Legado na pele](https://legado-na-pele.pages.dev/)
-Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsApp replies. React + TypeScript on Cloudflare..
+<img align="left" src="https://github.com/user-attachments/assets/8066d8df-f5be-463d-b6a1-a3147658a103" width="80" height="80" alt="Legado na Pele logo">
 
-- **Stack:** React, Vite, React Router, JavaScript, TypeScript, CSS, Cloudflare Pages, Cloudflare Pages Functions, Cloudflare D1, Cloudflare R2, JWT, API REST, Git, GitHub
-- **Highlights:** Built a full-stack site and admin panel for a real tattoo studio, now live in production. The artist publishes photos, manages quote requests and replies to each client on WhatsApp. Runs entirely on Cloudflare's free tier.
-- 🔗 [Repository](https://github.com/Miranda070/legado-na-pele) · 
+**Legado na Pele**<br>
+Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsApp replies. Live in production.<br>
+Technologies: `React`, `Vite`, `React Router`, `JavaScript`, `TypeScript`, `CSS`, `Cloudflare Pages`, `Cloudflare Pages Functions`, `Cloudflare D1`, `Cloudflare R2`, `JWT`, `REST API`, `Git`, `GitHub`<br>
+Built a full-stack site and admin panel for a real tattoo studio. The artist publishes photos, manages quote requests and replies to each client on WhatsApp. Runs entirely on Cloudflare's free tier.<br>
+[Repository](https://github.com/Miranda070/legado-na-pele) · [Live demo](https://legado-na-pele.pages.dev/)
 
+<br clear="left"/>
 
-##  Currently
+---
+
+## Currently
 
 - Building and improving my projects
 - Deepening my knowledge of TypeScript and React
@@ -45,7 +41,7 @@ Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsA
 
 ---
 
-## 📬 Let's Connect
+## Let's Connect
 
 <p>
   <a href="mailto:mirandaisabela821@gmail.com">
