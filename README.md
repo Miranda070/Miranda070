@@ -38,7 +38,6 @@ Built a full-stack site and admin panel for a real tattoo studio. The artist pub
 ## Currently
 
 - Building and improving my projects
-- Deepening my knowledge of TypeScript and React
 - Open to learning, collaborating and new opportunities
 
 ---
