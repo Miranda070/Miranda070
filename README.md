@@ -5,10 +5,6 @@
 I enjoy turning ideas into working products, learning something new with every project, and writing code that is easy to read and maintain. Feel free to explore my repositories and follow my journey!
 
 ---
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Miranda070&show_icons=true&hide_border=true&theme=transparent&hide_title=true&rank_icon=github" height="180" alt="GitHub statistics"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Miranda070&layout=donut&hide_border=true&theme=transparent" height="180" alt="Most used languages"/>
-</p>
 
 ##  Tech Stack
 
