@@ -43,7 +43,7 @@ Built a full-stack site and admin panel for a real tattoo studio. The artist pub
 **Helpdesk**<br>
 IT ticketing system with role-based access, SLA deadlines, internal notes and a dashboard with charts. Live demo with sample data.<br>
 
-**Technologies:** `React`, `Vite`, `React Router`, `TypeScript`, `Recharts`, `CSS`, `Node.js`, `Express`, `MySQL`, `Zod`, `JWT`, `REST API`, `Vercel`, `Git`, `GitHub`<br>
+**Technologies:** `React`, `Vite`, `React Router`, `TypeScript`, `Recharts`, `CSS`, `Node.js`, `Express`, `MySQL`, `Zod`, `JWT`, `REST API`, `Vercel`<br>
 
 Built a full-stack helpdesk where users open tickets and a support team handles them within a deadline set by priority. It has three access roles, internal notes visible only to staff, list and board views, a dashboard with charts and dark mode. The live demo runs on sample data in the browser, and the full version runs locally with the Express API and MySQL.<br>
 
