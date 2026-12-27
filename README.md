@@ -1,4 +1,4 @@
-# Hi, I'm Isabela 
+# Hi, I'm Isabela
 
 **Full-stack developer** focused on building clean, functional web applications.
 
@@ -6,7 +6,7 @@ I enjoy turning ideas into working products, learning something new with every p
 
 ---
 
-##  Tech Stack
+## Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -61,7 +61,7 @@ Built a full-stack helpdesk where users open tickets and a support team handles 
 ## Let's Connect
 
 <p>
-  <a href="mailto:mirandaisabela821@gmail.com">
+  <a href="mailto:isabelamirandadev@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
   <a href="https://www.linkedin.com/in/isabela-miranda-3b2538324" target="_blank">
