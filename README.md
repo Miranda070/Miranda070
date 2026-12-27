@@ -21,19 +21,35 @@ I enjoy turning ideas into working products, learning something new with every p
 
 ---
 
-##  Projects
+## Projects
 
 <img align="left" src="https://github.com/user-attachments/assets/8066d8df-f5be-463d-b6a1-a3147658a103" width="80" height="80" alt="Legado na Pele logo">
 
 **Legado na Pele**<br>
 Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsApp replies. Live in production.<br>
-Technologies: `React`, `Vite`, `React Router`, `JavaScript`, `TypeScript`, `CSS`, `Cloudflare Pages`, `Cloudflare Pages Functions`, `Cloudflare D1`, `Cloudflare R2`, `JWT`, `REST API`, `Git`, `GitHub`<br>
+
+**Technologies:** `React`, `Vite`, `React Router`, `JavaScript`, `TypeScript`, `CSS`, `Cloudflare Pages`, `Cloudflare Pages Functions`, `Cloudflare D1`, `Cloudflare R2`, `JWT`, `REST API`, `Git`, `GitHub`<br>
+
 Built a full-stack site and admin panel for a real tattoo studio. The artist publishes photos, manages quote requests and replies to each client on WhatsApp. Runs entirely on Cloudflare's free tier.<br>
+
 [Repository](https://github.com/Miranda070/legado-na-pele) · [Live demo](https://legado-na-pele.pages.dev/)
 
 <br clear="left"/>
 
 ---
+
+<img align="left" src="https://github.com/user-attachments/assets/8d3aebcb-6420-42e9-be51-4f65a8a45389" width="80" height="80" alt="Helpdesk logo">
+
+**Helpdesk**<br>
+IT ticketing system with role-based access, SLA deadlines, internal notes and a dashboard with charts. Live demo with sample data.<br>
+
+**Technologies:** `React`, `Vite`, `React Router`, `TypeScript`, `Recharts`, `CSS`, `Node.js`, `Express`, `MySQL`, `Zod`, `JWT`, `REST API`, `Vercel`, `Git`, `GitHub`<br>
+
+Built a full-stack helpdesk where users open tickets and a support team handles them within a deadline set by priority. It has three access roles, internal notes visible only to staff, list and board views, a dashboard with charts and dark mode. The live demo runs on sample data in the browser, and the full version runs locally with the Express API and MySQL.<br>
+
+[Repository](https://github.com/Miranda070/helpdesk-system) · [Live demo](https://helpdesk-system-orpin.vercel.app)
+
+<br clear="left"/>
 
 ## Currently
 
