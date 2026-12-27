@@ -23,20 +23,6 @@ I enjoy turning ideas into working products, learning something new with every p
 
 ## Projects
 
-<img align="left" src="https://github.com/user-attachments/assets/8066d8df-f5be-463d-b6a1-a3147658a103" width="80" height="80" alt="Legado na Pele logo">
-
-**Legado na Pele**<br>
-Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsApp replies. Live in production.<br>
-
-**Technologies:** `React`, `Vite`, `React Router`, `JavaScript`, `TypeScript`, `CSS`, `Cloudflare Pages`, `Cloudflare Pages Functions`, `Cloudflare D1`, `Cloudflare R2`, `JWT`, `REST API`, `Git`, `GitHub`<br>
-
-Built a full-stack site and admin panel for a real tattoo studio. The artist publishes photos, manages quote requests and replies to each client on WhatsApp. Runs entirely on Cloudflare's free tier.<br>
-
-[Repository](https://github.com/Miranda070/legado-na-pele) · [Live demo](https://legado-na-pele.pages.dev/)
-
-<br clear="left"/>
-
----
 
 <img align="left" src="https://github.com/user-attachments/assets/8d3aebcb-6420-42e9-be51-4f65a8a45389" width="80" height="80" alt="Helpdesk logo">
 
@@ -51,6 +37,20 @@ Built a full-stack helpdesk where users open tickets and a support team handles 
 
 <br clear="left"/>
 
+<img align="left" src="https://github.com/user-attachments/assets/8066d8df-f5be-463d-b6a1-a3147658a103" width="80" height="80" alt="Legado na Pele logo">
+
+**Legado na Pele**<br>
+Website and admin panel for a tattoo studio: portfolio, online quotes and WhatsApp replies. Live in production.<br>
+
+**Technologies:** `React`, `Vite`, `React Router`, `JavaScript`, `TypeScript`, `CSS`, `Cloudflare Pages`, `Cloudflare Pages Functions`, `Cloudflare D1`, `Cloudflare R2`, `JWT`, `REST API`, `Git`, `GitHub`<br>
+
+Built a full-stack site and admin panel for a real tattoo studio. The artist publishes photos, manages quote requests and replies to each client on WhatsApp. Runs entirely on Cloudflare's free tier.<br>
+
+[Repository](https://github.com/Miranda070/legado-na-pele) · [Live demo](https://legado-na-pele.pages.dev/)
+
+<br clear="left"/>
+
+---
 ## Currently
 
 - Building and improving my projects
